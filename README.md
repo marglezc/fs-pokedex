@@ -15,3 +15,7 @@ Start by running `npm install` inside the project  folder
 ## Deployed Application
 
 - Render: <https://fs-pokedex.onrender.com> (reemplaza con la URL asignada por Render)
+
+## Other Repository (Exercises 21-22)
+
+- App repository: <https://github.com/marglezc/TU-OTRO-REPO> (reemplaza con el enlace al repositorio de los ejercicios 21-22)
